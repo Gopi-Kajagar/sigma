@@ -309,6 +309,7 @@ nav button{
 section.first > div{
     display: flex;
     flex-direction: column;
+    padding: 34px 0;
 }
 .container{
     display:flex;
@@ -369,13 +370,13 @@ section.first > div{
 }
 
 .first > div :first-child{
-    font-size: 32px;
+    font-size: 20px;
     font-weight: bolder;
 
 }
 
 .first > div :first-child(2){
-    font-size: 20px;
+    font-size:20px;
     font-weight: bolder;
 
 }
