@@ -44,7 +44,7 @@ nav img{
     color: red;
     width: 130px;
     position: relative;
-    /* z-index: 10; */
+    z-index: 10;
 }
 
 nav button{
@@ -162,8 +162,9 @@ nav button{
     height: 200px;
     display: flex;
     gap:30px;
-    overflow-block: auto;
-    overflow: auto;
+    /* overflow-block: auto; */
+    overflow-y: auto;
+    flex-wrap: wrap;
     
     /* overflow-y: scroll; */
     background-color: rgb(11, 8, 8);
@@ -309,11 +310,16 @@ section.first > div{
     display: flex;
     flex-direction: column;
 }
-
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
 .first{
     display: flex;
     justify-content: center;
-    max-width: 90vw;
+    max-width: 200px;
     border-radius: 20px;
     height:150px;
     margin: 10px;
@@ -326,7 +332,7 @@ section.first > div{
 .second{
     display: flex;
     justify-content: center;
-    max-width: 90vw;
+    max-width: 200px;
     border-radius: 20px;
     height:150px;
     margin: 10px;
@@ -339,7 +345,7 @@ section.first > div{
 .third{
     display: flex;
     justify-content: center;
-    max-width: 90vw;
+    max-width: 200px;
     border-radius: 20px;
     height:150px;
     margin: 10px;
@@ -352,7 +358,7 @@ section.first > div{
 .fourth{
     display: flex;
     justify-content: center;
-    max-width: 90vw;
+    max-width: 200px;
     border-radius: 20px;
     height:150px;
     margin: 10px;
