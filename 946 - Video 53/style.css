@@ -19,13 +19,13 @@ body{
     background-size:max(1200px, 100vw) ;
     height:70vh;
     position: relative;
+    opacity: 0.69;
 
 }
 
 .main .box{
     height: 00vh;
     width: 100%;
-    opacity: 0.69;
     background-color: black;
     position: absolute;
     top: 0;
@@ -38,11 +38,11 @@ nav{
     justify-content: space-between;
     align-items: center;
     gap:100px;
-    height: 62px;
+    height: 100px;
 }
 nav img{
     color: red;
-    width: 114px;
+    width: 130px;
     position: relative;
     z-index: 10;
 }
@@ -54,7 +54,7 @@ nav button{
 
 .hero{
     font-family:"Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
-    height:calc(100% - 62px);
+    height:calc(100% - 100px);
     display: flex;
     align-items: center;
     justify-content: center;
