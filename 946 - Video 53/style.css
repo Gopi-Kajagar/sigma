@@ -109,13 +109,11 @@ nav button {
     font-size: 20px;
     border-radius: 4px;
     font-weight: 400;
-
 }
 
 .btn-red-sm {
     background-color: red;
     color: white;
-
 }
 
 .main input {
@@ -127,7 +125,6 @@ nav button {
     background-color: rgba(23, 23, 23, 0.7);
     /* opacity: 0.5; */
     border: 1px solid rgba(246, 238, 238, 0.5);
-
 }
 
 .hero-buttons {
@@ -271,32 +268,11 @@ nav button {
 
 }
 
-/* .middleBR{
-    eight: 7.5rem;
-    width: 1.5rem;
-    border-radius: 0.5rem;
-    border-width: medium;
-    border-style: none;
-    border-color: currentcolor;
-    border-image: none;
-    display: flex;
-    -webkit-box-align: center;
-    align-items: center;
-    padding: 0px;
-    margin: 0px;
-    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
-    color: rgba(255, 255, 255, 0.7);
-    background-color: rgba(255, 255, 255, 0.1);
-    cursor: pointer;
-} */
-
 .secImg img {
     position: relative;
     /* z-index: 10; */
     top: 60px;
     left: 20px;
-
-
 }
 
 section.first>div {
@@ -367,31 +343,26 @@ section.first>div {
 .first>div :first-child {
     font-size: 20px;
     font-weight: bolder;
-
 }
 
 .first>div :first-child(2) {
     font-size: 20px;
     font-weight: bolder;
-
 }
 
 .second>div :first-child {
     font-size: 20px;
     font-weight: bolder;
-
 }
 
 .second>div :first-child(2) {
     font-size: 20px;
     font-weight: bolder;
-
 }
 
 .third>div :first-child {
     font-size: 20px;
     font-weight: bolder;
-
 }
 
 .third>div :first-child(2) {
@@ -409,7 +380,6 @@ section.first>div {
 .fourth>div :first-child(2) {
     font-size: 18px;
     font-weight: bolder;
-
 }
 
 .faq {
@@ -439,11 +409,7 @@ section.first>div {
     color: white;
     /* margin-left:20px; */
     cursor: pointer;
-
-
-
     justify-content: space-between;
-
 }
 
 footer {
@@ -469,9 +435,10 @@ footer span {
 
 @media screen and (max-width: 1300px) {
 
-    nav{
+    nav {
         max-width: 90vw;
     }
+
     .footer {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -479,37 +446,31 @@ footer span {
     }
 
     .hero> :nth-child(1) {
-
         font-size: 32px;
-
-
     }
 
     .hero> :nth-child(2) {
-
         font-size: 18px;
-
-
     }
 
     .hero> :nth-child(3) {
-
         font-size: 18px;
-
-
     }
-    .hero-buttons{
+
+    .hero-buttons {
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         gap: 16px;
     }
-    .faq h2{
+
+    .faq h2 {
         text-align: center;
         font-size: 32px;
     }
-    .footer{
+
+    .footer {
         max-width: 90vw;
     }
 }
