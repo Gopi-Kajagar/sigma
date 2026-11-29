@@ -43,10 +43,11 @@ nav {
 }
 
 nav img {
-    color: red;
+    color: rgb(255, 0, 0);
     width: 130px;
     position: relative;
     z-index: 10;
+    filter: contrast(100%);
 }
 
 nav button {
@@ -66,15 +67,12 @@ nav button {
     position: relative;
     gap: 23px;
     padding: 0px 29px;
-
-
 }
 
 .hero> :nth-child(1) {
     font-weight: bolder;
     font-size: 48px;
     text-align: center;
-
 }
 
 .hero> :nth-child(2) {
@@ -92,7 +90,6 @@ nav button {
 .separation {
     height: 11px;
     background-color: grey;
-
 }
 
 .btn {
