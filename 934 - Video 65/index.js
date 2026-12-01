@@ -12,6 +12,7 @@ for (let i=1; i <= num; i++){
 }
 
 console.log(factorial);
+
 // let num = prompt("Enter a number to calculate its factorial: ");
 
 // let factorial = 1;
