@@ -1,7 +1,7 @@
 console.log("hello gopi bhai");
 
 
-
+// question understanding goes wrong
 
 // document.querySelector(".box").style.color = "red";
 
