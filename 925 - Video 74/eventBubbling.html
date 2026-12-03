@@ -6,23 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Event Bubbling</title>
     <style>
-        .child{
+        .child {
             background-color: aliceblue;
             border: 2px solid black;
             margin: 14px;
             padding: 14px;
             cursor: pointer;
-            
+
         }
-        .childContainer{
+
+        .childContainer {
             background-color: rgb(219, 219, 25);
-             margin: 14px;
+            margin: 14px;
             padding: 14px;
 
         }
-        .container{
+
+        .container {
             background-color: rgb(105, 52, 226);
-             margin: 14px;
+            margin: 14px;
             padding: 14px;
 
         }
@@ -54,6 +56,23 @@
 
         })
 
+
+        function getrandomColor() {
+            let val1 = Math.ceil(0 + Math.random() * 255);
+            let val2 = Math.ceil(0 + Math.random() * 255);
+            let val3 = Math.ceil(0 + Math.random() * 255);
+            return `rgb(${val1}, ${val2}, ${val3})`
+        }
+
+        // let a=setInterval(() => {
+        //     document.querySelector(".childContainer").style.background = getrandomColor();
+        // }, 1000);
+        // console.log(a);
+
+        let a=setTimeout(() => {
+            document.querySelector(".childContainer").style.background = getrandomColor();
+        }, 2000);
+        console.log(a);
     </script>
 </body>
 
